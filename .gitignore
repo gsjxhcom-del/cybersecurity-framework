@@ -3,3 +3,8 @@ node_modules/
 __pycache__/
 *.pyc
 .DS_Store
+# Malware lab: never commit VM state, samples or captures
+.vagrant/
+labs/**/samples/
+labs/**/*.zip
+labs/**/*.pcap
