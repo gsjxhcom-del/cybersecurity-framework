@@ -127,6 +127,7 @@ tree/                  domain JSON (source of truth) + auto-generated .md mirror
 tree/_structure.json   pillar → main-category → domain grouping
 docs/                  the GitHub Pages site (index.html + data/tree.json + robots + sitemap + 404 + manifest)
 scripts/build.py       merges tree/*.json into the site data + markdown mirrors (--ci validates + checks determinism)
+labs/malware-analysis/  isolated malware-analysis lab (Vagrant: REMnux + optional FLARE-VM, internal network only)
 SCHEMA.md              the tool-tree data format (v2, recursive)
 ETHICS.md              intent & scope foundation — read first
 SCOPE.md               the authorized-testing checklist
